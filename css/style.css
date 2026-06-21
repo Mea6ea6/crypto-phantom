@@ -1,0 +1,409 @@
+/* Обнуление*/
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    }
+    :before,*:after{
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    }
+    :focus,:active{outline: none;}
+    a:focus,a:active{outline: none;}
+
+    nav,footer,header,aside{display: block;}
+
+    html,body{
+    height: 100%;
+    width: 100%;
+    font-size: 100%;
+    line-height: 1;
+    font-size: 14px;
+    -ms-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    }
+    input,button,textarea{font-family:inherit;font-size:inherit;font-weight: inherit;color: inherit}
+    input::-ms-clear{display: none;}
+    button{cursor: pointer;}
+    button::-moz-focus-inner {padding:0;border:0;}
+    a, a:visited{font-family:inherit;text-decoration: none;font-size:inherit;font-weight: inherit;color: inherit}
+    a:hover{text-decoration: none;}
+    ul li{list-style: none;}
+    img{vertical-align: top;}
+    
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+    }
+    
+    a,p,h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight: 400;color: inherit}
+/*Обнуление*/
+
+@font-face {
+	font-family: 'CircularStd';
+	src: url('../fonts/CircularStd-Medium.eot');
+	src: local('☺'), url('../fonts/CircularStd-Medium.woff') format('woff'), url('../fonts/CircularStd-Medium.woff2') format('woff2'), url('../fonts/CircularStd-Medium.ttf') format('truetype'), url('../fonts/CircularStd-Medium.svg') format('svg');
+	font-weight: 500;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'CircularStd';
+	src: url('fonts/CircularStd-Bold.eot');
+	src: local('☺'), url('../fonts/CircularStd-Bold.woff') format('woff'), url('../fonts/CircularStd-Bold.woff2') format('woff2'), url('../fonts/CircularStd-Bold.ttf') format('truetype'), url('../fonts/CircularStd-Bold.svg') format('svg');
+	font-weight: 700;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'CircularStd';
+	src: url('fonts/CircularStd-Black.eot');
+	src: local('☺'), url('../fonts/CircularStd-Black.woff') format('woff'), url('../fonts/CircularStd-Black.woff2') format('woff2'), url('../fonts/CircularStd-Black.ttf') format('truetype'), url('../fonts/CircularStd-Black.svg') format('svg');
+	font-weight: 900;
+	font-style: normal;
+}
+
+h1 {
+    font-weight: 900;
+    font-size: 70px;
+    line-height: 115%;
+    color: #fff;
+}
+h2{
+    font-weight: 900;
+    font-size: 36px;
+    line-height: 100%;
+    color: #e44a54;
+}
+
+body {
+    font-family: 'CircularStd';
+    color: #fff;
+    overflow-x: hidden;
+    background: linear-gradient(190.16deg, #3C2527 7.96%, #2C2D30 28.53%) fixed;
+}
+.container {
+    max-width: 1300px;
+    width: 100%;
+    padding: 0px 10px;
+    margin: 0 auto;
+}
+.button {
+    background-color: #4E44CE;
+    transition: 0.2s;
+}
+.button:hover {
+    -webkit-transform: scale(0.95);
+    -ms-transform: scale(0.95);
+    transform: scale(0.95);
+}
+
+.header {
+    height: 71px;
+    margin-bottom: 150px;
+}
+.header__block {
+    width: 100%;
+    z-index: 4;
+    position: fixed;
+    top: 0;
+    left: 0;
+    backdrop-filter: blur(24px);
+}
+.header__content {
+    height: 71px;
+    padding: 0px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header__button {
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 41px;
+    border-radius: 88px;
+}
+.main {
+    width: 100%;
+}
+.main__content {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin-bottom: 60px;
+}
+.main__block {
+    width: 44%;
+}
+.main__attention {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 120px;
+}
+.main__attention-title {
+    margin-bottom: 18px;
+}
+.main__attention-heading {
+    margin-bottom: 26px;
+}
+.main__attention-subtitle {
+    color: #aeafb0;
+    margin-bottom: 36px;
+}
+.main__attention-subtitle span{
+    color: #fff;
+}
+.main__attention-button {
+    font-size: 20px;
+    padding: 21px 121px;
+    border-radius: 71px;
+}
+.main__img-1 {
+    display: none;
+}
+.main__reasons {
+    width: 100%;
+}
+.main__reasons-title {
+    width: 46%;
+    margin-bottom: 27px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 135%;
+}
+.main__reasons-items {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.main__reasons-item {
+    height: 190px;
+    width: 42%;
+    padding: 26px 0px 0px 26px;
+    background: #35363a;
+    border-radius: 12px;
+}
+.main__reasons-item img{
+    margin-bottom: 16px;
+    width: auto;
+}
+.main__reasons-item p{
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 135%;
+}
+.main__img-2 {
+    position: absolute;
+    right: -182px;
+    top: -98px;
+}
+
+
+
+
+/* Адаптив */
+@media screen and (max-width: 1440px) {
+    .container {
+        max-width: 1100px;
+    }
+    .main__block {
+        width: 58%;
+    }
+    .main__img-2 {
+        width: 600px;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .container {
+        width: 960px;
+    }
+    .main__block {
+        width: 74%;
+    }
+    .main__img-2 {
+        width: 500px;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .container {
+        width: 760px;
+    }
+    .main__attention-subtitle {
+        width: 60%;
+    }
+    .main__block {
+        width: 74%;
+    }
+    .main__img-2 {
+        width: 500px;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 840px) {
+    .container {
+        width: 640px;
+    }
+    h1 {
+        font-size: 60px;
+    }
+    .main__block {
+        width: 80%;
+    }
+    .main__attention-heading {
+        width: 90%;
+    }
+    .main__attention-subtitle {
+        width: 50%;
+    }
+    .main__img-2 {
+        width: 470px;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        width: 540px;
+    }
+    h1 {
+        font-size: 56px;
+    }
+    h2{
+        font-size: 26px;
+    }
+    .main__block {
+        width: 90%;
+    }
+    .main__attention-heading {
+        width: 90%;
+    }
+    .main__img-2 {
+        width: 420px;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 580px) {
+    a, p, h1, h2, h3, h4, h5, h6  {
+        text-align: center;
+    }
+    h1 {
+        font-size: 43px;
+    }
+    .container {
+        width: 425px;   
+    }
+    .main br {
+        display: none;
+    }
+    .main__attention-subtitle {
+        width: 90%;
+        font-size: 19px;
+    }
+    .header__content {
+        justify-content: center;
+    }
+    .header__button {
+        display: none;
+    }
+    .main__block {
+        width: 100%;
+    }
+    .main__attention {
+        align-items: center;
+    }
+    .main__attention-button {
+        padding: 21px 171px;
+    }
+    .main__img-1 {
+        display: initial;
+        height: auto;
+        width: 650px;
+        margin-bottom: 48px;
+    }
+    .main__img-2 {
+        display: contents;
+    }
+    .main__reasons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .main__reasons-title {
+        width: 75%;
+    }
+    .main__reasons-item {
+        width: 100%;
+        padding: 55px 0px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+}
+
+@media screen and (max-width: 490px) {
+    .container {
+        width: 400px;
+    }
+    h1 {
+        font-size: 41px;
+    }
+    .main__attention-button {
+        padding: 21px 151px;
+    }
+}
+
+@media screen and (max-width: 465px) {
+    .container {
+        width: 410px;
+    }
+    h1 {
+        font-size: 42px;
+    }
+    .main__attention-button {
+        padding: 21px 151px;
+    }
+    .main__attention-subtitle {
+        font-size: 17px;
+    }
+    .main__reasons-item p {
+        width: 85%;
+    }
+    .main__attention-button {
+        padding: 21px 100px;
+    }
+}
+@media screen and (max-width: 440px) {
+    .container {
+        width: 380px;
+    }
+    .main__img-1 {
+        width: 600px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .container {
+        width: 280px;
+    }
+    h1 {
+        font-size: 31px;
+    }
+    .main__attention-subtitle {
+        font-size: 15px;
+    }
+    .main__img-1 {
+        width: 450px;
+    }
+}
+/* Адаптив */

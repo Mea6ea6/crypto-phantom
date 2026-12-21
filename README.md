@@ -3,7 +3,7 @@
 
 # Phantom
 
-**A layout mockup of a fake "hacking attempt" wallet-security alert page.**
+**A layout mockup of a crypto-wallet landing page with a collectibles preview.**
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-open-111827?style=for-the-badge)](https://mea6ea6.github.io/crypto-phantom/)
 
@@ -18,7 +18,7 @@
 
 ## About
 
-Phantom is a single-page front-end layout practice project (Yandex Practicum course) that reproduces the look of a "Hacking Attempt Detected" security-warning screen in the visual style of the Phantom wallet. It is a static mockup built to practice responsive layout and BEM naming — there is no real wallet, no backend and it collects nothing.
+Phantom is a single-page front-end layout practice project (Yandex Practicum course) that reproduces a wallet-app landing page in the visual style of the Phantom wallet: a welcome hero, a phone preview with placeholder collectibles and a list of key features. All copy is neutral demo text. It is a static mockup built to practice responsive layout and BEM naming — there is no real wallet, no backend and it collects nothing.
 
 ## Screenshots
 
@@ -28,9 +28,9 @@ Phantom is a single-page front-end layout practice project (Yandex Practicum cou
 
 ## Features
 
-- Responsive layout with ten breakpoints, from 1440 px down to 420 px, tuned for small phones
-- "Hacking Attempt Detected" attention banner with an "Update" call-to-action button
-- "Reasons and signs of hacking attempts" list with icon cards
+- Responsive layout with no horizontal scroll from 1440 px down to 320 px
+- Welcome hero ("Your Wallet, Simplified") with a "Learn more" button
+- "Key features of the app" list with icon cards and a phone mock-up of a collectibles gallery
 - Custom self-hosted font (`CircularStd-Black`, preloaded)
 - BEM class naming throughout the markup and styles
 

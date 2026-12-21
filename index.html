@@ -4,66 +4,66 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Phantom: educational layout mockup of a crypto wallet landing page (HTML, CSS, BEM).">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="preload" href="fonts/CircularStd-Black.ttf">
+    <link rel="preload" href="fonts/CircularStd-Black.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" type="image/png" href="favicon.png">
     <title>Phantom</title>
 </head>
 <body>
-    
+
     <header class="header">
         <div class="header__block">
             <div class="header__content">
-                <img class="header__logo" src="img/phantom-logo.svg" draggable="false">
-                <a class="header__button button" href="#">Update</a>
+                <img class="header__logo" src="img/phantom-logo.svg" alt="Phantom logo" draggable="false">
+                <a class="header__button button" href="#features">Learn more</a>
             </div>
         </div>
     </header>
 
-    <section class="main">
+    <main class="main">
         <div class="container">
             <div class="main__content">
                 <div class="main__block">
                     <div class="main__attention">
-                        <h2 class="main__attention-title">ATTENTION!</h2>
-                        <h1 class="main__attention-heading">Hacking Attempt Detected</h1>
-                        <p class="main__attention-subtitle">Please update your <span>Secret Recovery Phrase</span> to protect your wallet</p>
-                        <a class="main__attention-button button" href="#">Update</a>
+                        <h2 class="main__attention-title">WELCOME</h2>
+                        <h1 class="main__attention-heading">Your Wallet, Simplified</h1>
+                        <p class="main__attention-subtitle">A demo landing page for a <span>friendly crypto wallet</span> and its collectibles</p>
+                        <a class="main__attention-button button" href="#features">Learn more</a>
                     </div>
-                    <img class="main__img-1" src="img/arm.svg" draggable="false">
-                    <div class="main__reasons">
-                        <p class="main__reasons-title">Reasons and signs of hacking attempts:</p>
+                    <img class="main__img-1" src="img/arm.svg" alt="Hand holding a phone with a collectibles gallery" draggable="false">
+                    <div class="main__reasons" id="features">
+                        <p class="main__reasons-title">Key features of the app:</p>
                         <ul class="main__reasons-items">
                             <li class="main__reasons-item">
-                                <img src="img/icon-1.svg">
-                                <p>Unprotected 
-                                    <br> Authorization 
-                                    <br> on Sites</p>
+                                <img src="img/icon-1.svg" alt="">
+                                <p>Collectibles
+                                    <br> Gallery</p>
                             </li>
                             <li class="main__reasons-item">
-                                <img src="img/icon-2.svg">
-                                <p>Recent NFT 
-                                    <br> Purchases</p>
+                                <img src="img/icon-2.svg" alt="">
+                                <p>NFT
+                                    <br> Activity</p>
                             </li>
                             <li class="main__reasons-item">
-                                <img src="img/icon-3.svg">
-                                <p>Suspicious 
-                                    <br> Win Notifications</p>
+                                <img src="img/icon-3.svg" alt="">
+                                <p>Instant
+                                    <br> Notifications</p>
                             </li>
                             <li class="main__reasons-item">
-                                <img src="img/icon-4.svg">
-                                <p>Unknow NFTs 
-                                    <br> in the Wallet</p>
+                                <img src="img/icon-4.svg" alt="">
+                                <p>Token
+                                    <br> Overview</p>
                             </li>
                         </ul>
                     </div>
                 </div>
-                <img  class="main__img-2" src="img/arm.svg" draggable="false">
+                <img class="main__img-2" src="img/arm.svg" alt="Hand holding a phone with a collectibles gallery" draggable="false">
             </div>
         </div>
-    </section>
+    </main>
 
-    <footer> <br> </footer>
+    <footer class="footer"></footer>
 
 </body>
 </html>

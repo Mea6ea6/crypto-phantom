@@ -12,7 +12,7 @@
     :focus,:active{outline: none;}
     a:focus,a:active{outline: none;}
 
-    nav,footer,header,aside{display: block;}
+    nav,footer,header,aside,main{display: block;}
 
     html,body{
     height: 100%;
@@ -50,14 +50,14 @@
 }
 @font-face {
 	font-family: 'CircularStd';
-	src: url('fonts/CircularStd-Bold.eot');
+	src: url('../fonts/CircularStd-Bold.eot');
 	src: local('☺'), url('../fonts/CircularStd-Bold.woff') format('woff'), url('../fonts/CircularStd-Bold.woff2') format('woff2'), url('../fonts/CircularStd-Bold.ttf') format('truetype'), url('../fonts/CircularStd-Bold.svg') format('svg');
 	font-weight: 700;
 	font-style: normal;
 }
 @font-face {
 	font-family: 'CircularStd';
-	src: url('fonts/CircularStd-Black.eot');
+	src: url('../fonts/CircularStd-Black.eot');
 	src: local('☺'), url('../fonts/CircularStd-Black.woff') format('woff'), url('../fonts/CircularStd-Black.woff2') format('woff2'), url('../fonts/CircularStd-Black.ttf') format('truetype'), url('../fonts/CircularStd-Black.svg') format('svg');
 	font-weight: 900;
 	font-style: normal;
@@ -73,7 +73,7 @@ h2{
     font-weight: 900;
     font-size: 36px;
     line-height: 100%;
-    color: #e44a54;
+    color: #aeafb0;
 }
 
 body {
@@ -83,6 +83,7 @@ body {
     background: linear-gradient(190.16deg, #3C2527 7.96%, #2C2D30 28.53%) fixed;
 }
 .container {
+    box-sizing: border-box;
     max-width: 1300px;
     width: 100%;
     padding: 0px 10px;
@@ -125,6 +126,7 @@ body {
 }
 .main {
     width: 100%;
+    overflow-x: clip;
 }
 .main__content {
     width: 100%;
@@ -204,7 +206,7 @@ body {
 
 
 
-/* Адаптив */
+/* Responsive */
 @media screen and (max-width: 1440px) {
     .container {
         max-width: 1100px;
@@ -221,6 +223,7 @@ body {
 @media screen and (max-width: 1199px) {
     .container {
         width: 960px;
+        max-width: 100%;
     }
     .main__block {
         width: 74%;
@@ -233,85 +236,65 @@ body {
 
 @media screen and (max-width: 1024px) {
     .container {
-        width: 760px;
+        width: 100%;
+        max-width: 760px;
     }
     .main__attention-subtitle {
         width: 60%;
     }
-    .main__block {
-        width: 74%;
-    }
     .main__img-2 {
         width: 500px;
-        height: auto;
     }
 }
 
-@media screen and (max-width: 840px) {
-    .container {
-        width: 640px;
-    }
+@media screen and (max-width: 768px) {
     h1 {
-        font-size: 60px;
+        font-size: 56px;
+    }
+    h2 {
+        font-size: 26px;
+    }
+    .header {
+        margin-bottom: 100px;
+    }
+    .container {
+        max-width: 560px;
     }
     .main__block {
-        width: 80%;
+        width: 90%;
     }
     .main__attention-heading {
         width: 90%;
     }
     .main__attention-subtitle {
-        width: 50%;
+        width: 70%;
     }
     .main__img-2 {
-        width: 470px;
-        height: auto;
-    }
-}
-
-@media screen and (max-width: 768px) {
-    .container {
-        width: 540px;
-    }
-    h1 {
-        font-size: 56px;
-    }
-    h2{
-        font-size: 26px;
-    }
-    .main__block {
-        width: 90%;
-    }
-    .main__attention-heading {
-        width: 90%;
-    }
-    .main__img-2 {
-        width: 420px;
-        height: auto;
+        width: 400px;
     }
 }
 
 @media screen and (max-width: 580px) {
-    a, p, h1, h2, h3, h4, h5, h6  {
+    a, p, h1, h2, h3, h4, h5, h6 {
         text-align: center;
     }
     h1 {
         font-size: 43px;
     }
-    .container {
-        width: 425px;   
-    }
-    .main br {
-        display: none;
-    }
-    .main__attention-subtitle {
-        width: 90%;
-        font-size: 19px;
+    .header {
+        margin-bottom: 70px;
     }
     .header__content {
         justify-content: center;
+        padding: 0 16px;
     }
     .header__button {
+        display: none;
+    }
+    .container {
+        padding: 0 16px;
+    }
+    .main br {
         display: none;
     }
     .main__block {
@@ -319,18 +302,30 @@ body {
     }
     .main__attention {
         align-items: center;
+        margin-bottom: 40px;
+    }
+    .main__attention-heading,
+    .main__attention-subtitle {
+        width: 100%;
+    }
+    .main__attention-subtitle {
+        font-size: 18px;
     }
     .main__attention-button {
-        padding: 21px 171px;
+        width: 100%;
+        max-width: 360px;
+        padding: 21px 0;
+        text-align: center;
     }
     .main__img-1 {
-        display: initial;
+        display: block;
+        width: 100%;
+        max-width: 420px;
         height: auto;
-        width: 650px;
-        margin-bottom: 48px;
+        margin: 0 auto 48px;
     }
     .main__img-2 {
-        display: contents;
+        display: none;
     }
     .main__reasons {
         display: flex;
@@ -338,72 +333,40 @@ body {
         align-items: center;
     }
     .main__reasons-title {
-        width: 75%;
+        width: 100%;
+    }
+    .main__reasons-items {
+        justify-content: center;
     }
     .main__reasons-item {
         width: 100%;
-        padding: 55px 0px;
+        height: auto;
+        padding: 36px 0;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
     }
-
 }
 
-@media screen and (max-width: 490px) {
-    .container {
-        width: 400px;
-    }
+@media screen and (max-width: 480px) {
     h1 {
-        font-size: 41px;
-    }
-    .main__attention-button {
-        padding: 21px 151px;
-    }
-}
-
-@media screen and (max-width: 465px) {
-    .container {
-        width: 410px;
-    }
-    h1 {
-        font-size: 42px;
-    }
-    .main__attention-button {
-        padding: 21px 151px;
+        font-size: 36px;
     }
     .main__attention-subtitle {
-        font-size: 17px;
+        font-size: 16px;
+    }
+    .main__reasons-title {
+        font-size: 20px;
     }
     .main__reasons-item p {
-        width: 85%;
-    }
-    .main__attention-button {
-        padding: 21px 100px;
-    }
-}
-@media screen and (max-width: 440px) {
-    .container {
-        width: 380px;
-    }
-    .main__img-1 {
-        width: 600px;
+        font-size: 18px;
     }
 }
 
-@media screen and (max-width: 420px) {
-    .container {
-        width: 280px;
-    }
+@media screen and (max-width: 360px) {
     h1 {
-        font-size: 31px;
-    }
-    .main__attention-subtitle {
-        font-size: 15px;
-    }
-    .main__img-1 {
-        width: 450px;
+        font-size: 30px;
     }
 }
-/* Адаптив */
+/* Responsive */
